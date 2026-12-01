@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Wosler Growth Proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE work: a proposal a clinic owner reads in two minutes, cost first
+   IDEA a diagnostic report for the business: findings, impression, recommendation
+   PICTURE a live "booking leak" funnel the owner tunes with his own numbers
+   COLOUR Kitebaze stone ground, warm ink, brand brown; loss red; Wosler teal for what's fixed
+   TYPE Space Grotesk display + Inter text
+   LAYOUT laptop: title + funnel side by side; phone: title, funnel, inputs */
+:root{color-scheme:light dark;
+--bg:light-dark(#FAF8F1,#131416);--sf:light-dark(#FFFFFF,#1B1C1F);--sk:light-dark(#F2EFE7,#232428);
+--ink:light-dark(#17191F,#EEEBE4);--mu:light-dark(#55575D,#A5A39C);--ln:light-dark(#E5E3DD,#2E2F33);
+--br:light-dark(#9F6B4E,#D29B7B);--brs:light-dark(#F1E6DD,#35271F);
+--red:light-dark(#B3261E,#F28B82);--reds:light-dark(#FBE9E7,#3A1F1D);
+--tl:light-dark(#00706F,#5FC9C4);--tls:light-dark(#E0F1EF,#173230);
+--dark:light-dark(#17191F,#0C0D0E);--on:#FAF8F1}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;margin:0;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,52px);font-weight:600}
+h2{font-size:clamp(26px,3.2vw,38px);font-weight:600}
+h3{font-size:19px;font-weight:600}
+p{margin:0}
+a{color:inherit}
+img,video{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(36px,5vw,72px)}
+.mu{color:var(--mu)}
+.lead{font-size:18px;color:var(--mu);max-width:62ch}
+nav.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+nav.top .wrap{display:flex;align-items:center;gap:18px;height:60px}
+.logo{font:700 20px "Space Grotesk";letter-spacing:-.02em;display:flex;align-items:center;gap:8px;text-decoration:none}
+.logo svg{width:26px;height:22px}
+.links{display:flex;gap:16px;font-size:14px;margin-left:auto;overflow-x:auto}
+.links a{text-decoration:none;color:var(--mu);white-space:nowrap}.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;font:600 15px Inter;border:1px solid var(--ln);background:var(--sf);color:var(--ink);text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn.pri{background:var(--br);border-color:var(--br);color:#fff}
+.btn:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--br);outline-offset:2px}
+.prep{font-size:14px;color:var(--mu);margin-bottom:14px}
+.prep b{color:var(--ink);font-weight:600}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:start}
+.hero .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.impr{margin-top:26px;border-left:3px solid var(--br);padding:4px 0 4px 16px;display:grid;gap:4px}
+.impr b{font:600 15px "Space Grotesk"}
+.leak{background:var(--sf);border:1px solid var(--ln);border-radius:20px;padding:22px;display:grid;gap:16px}
+.leak .res{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.leak .big{font:700 clamp(40px,6vw,64px)/1 "Space Grotesk";letter-spacing:-.03em;color:var(--red);white-space:nowrap}
+.stage{display:grid;grid-template-columns:9.5em minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:14px}
+.bar{height:30px;border-radius:6px;background:var(--tl);transition:width .5s ease}
+.bar.l{background:var(--red)}
+.stage .n{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.drop{font-size:13px;color:var(--red);padding-left:calc(9.5em + 10px)}
+.inputs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:10px;border-top:1px dashed var(--ln);padding-top:14px}
+.inputs label{display:grid;gap:4px;font-size:13px;color:var(--mu)}
+.inputs input{font:16px Inter;padding:8px 10px;border:1px solid var(--ln);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+.note{font-size:13px;color:var(--mu)}
+.formula{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.fcell{background:var(--sk);border-radius:12px;padding:12px;display:grid;gap:2px}
+.fcell b{font:700 clamp(18px,2.1vw,25px)/1.1 "Space Grotesk";white-space:nowrap;letter-spacing:-.02em}
+.fcell b.l{color:var(--red)}
+.fcell span{font-size:13px;color:var(--mu)}
+/* costs */
+.sechead{display:grid;gap:10px;margin-bottom:28px;max-width:760px}
+.costs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.cost{background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:20px;display:grid;gap:8px;align-content:start}
+.cost .fig{font:700 28px/1.1 "Space Grotesk";color:var(--red)}
+.cost .why{font-size:14px;color:var(--mu)}
+.cost .ev{font-size:13px;color:var(--br)}
+.cost.priv{background:var(--reds);border-color:transparent}
+@media(min-width:1000px){#cost .cost.priv{grid-column:span 2}}
+/* built */
+.dark{background:var(--dark);color:#EEEBE4}
+.dark .mu,.dark .lead{color:#A5A39C}
+.built{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:start}
+.vid{border-radius:16px;overflow:hidden;background:#000;aspect-ratio:16/9}
+.vid video{width:100%;height:100%}
+.feats{display:grid;gap:14px}
+.feat{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:center}
+.feat img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;object-position:top left;width:120px}
+.feat b{font:600 16px "Space Grotesk";display:block;color:#fff}
+.feat span{font-size:14px;color:#A5A39C}
+.dark .btn{background:transparent;color:#EEEBE4;border-color:#3A3B40}
+.dark .btn.pri{background:var(--br);border-color:var(--br);color:#fff}
+/* demos */
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.tab{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--ln);background:var(--sf);color:var(--mu);font:600 14px Inter;cursor:pointer}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.panel{background:var(--sf);border:1px solid var(--ln);border-radius:20px;padding:clamp(16px,3vw,28px)}
+.panel[hidden]{display:none}
+.pgrid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;align-items:start}
+.steps{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:6px}
+.steps button{width:100%;text-align:left;background:none;border:1px solid transparent;border-radius:12px;padding:10px 12px;cursor:pointer;color:var(--mu);font:500 15px Inter;display:grid;grid-template-columns:28px minmax(0,1fr);gap:6px}
+.steps button[aria-current=step]{background:var(--sk);color:var(--ink);border-color:var(--ln)}
+.steps .k{font:600 14px "Space Grotesk";color:var(--br)}
+.steps small{display:block;font-size:13px;color:var(--mu);margin-top:2px}
+.ctrl{display:flex;gap:8px;margin-top:14px}
+.phone{width:300px;max-width:100%;margin-inline:auto;border:10px solid #111;border-radius:38px;background:#fff;color:#17191F;height:560px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 18px 40px -24px rgba(0,0,0,.5)}
+.ph-top{background:#0b5f86;color:#fff;padding:14px 16px 10px;font:600 14px Inter;display:flex;justify-content:space-between}
+.ph-body{flex:1;padding:14px;display:grid;gap:10px;align-content:start;font-size:13px;overflow:hidden}
+.req{position:relative;border:1px solid #d8d6d0;border-radius:6px;padding:12px;background:#fffdf7;font-size:11px;line-height:1.45;display:grid;gap:4px}
+.req .hd{font-weight:700;font-size:12px;padding-right:62px;border-bottom:1px solid #e6e2d8;padding-bottom:4px}
+.req .hl{background:transparent;border-radius:3px;transition:background .4s}
+.req.read .hl{background:#d9f0ee}
+.stamp{position:absolute;right:8px;top:8px;border:2px solid #c0392b;color:#c0392b;font:700 11px Inter;padding:1px 6px;transform:rotate(8deg);letter-spacing:.06em}
+.scan{position:absolute;left:0;right:0;height:3px;background:#22b3a9;box-shadow:0 0 12px #22b3a9;top:0;animation:sc 2s linear infinite}
+@keyframes sc{to{top:100%}}
+.cam{position:relative;border-radius:10px;background:#0f1418;padding:22px 16px}
+.cam::before,.cam::after{content:"";position:absolute;width:26px;height:26px;border:3px solid #22b3a9}
+.cam::before{left:8px;top:8px;border-right:0;border-bottom:0}.cam::after{right:8px;bottom:8px;border-left:0;border-top:0}
+.fld{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:6px;padding:7px 0;border-bottom:1px solid #eee}
+.fld span:first-child{color:#666}
+.chip{display:inline-block;font-size:11px;font-weight:600;padding:2px 8px;border-radius:99px;background:#e0f1ef;color:#00706f}
+.card{border:1px solid #e6e4df;border-radius:10px;padding:10px;display:grid;gap:3px}
+.card.on{border-color:#00706f;box-shadow:0 0 0 2px #e0f1ef}
+.pbtn{background:#d35400;color:#fff;border:0;border-radius:8px;padding:11px;font:600 14px Inter;text-align:center}
+.tl{display:grid;gap:8px}.tl div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:8px}.tl b{color:#00706f;font-size:11px}
+/* dashboard */
+.dash{display:grid;gap:16px}
+.dbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.dbar select{font:16px Inter;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--ln);background:var(--bg);color:var(--ink)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10em),1fr));gap:10px}
+.kpi{background:var(--sk);border-radius:12px;padding:14px;display:grid;gap:2px}
+.kpi .v{font:700 28px/1.1 "Space Grotesk";white-space:nowrap}
+.kpi .c{font-size:13px}.up{color:var(--tl)}.dn{color:var(--red)}
+.dgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px}
+.box{border:1px solid var(--ln);border-radius:14px;padding:16px;display:grid;gap:10px;align-content:start}
+.row{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3.5em;gap:10px;align-items:center;font-size:14px}
+.row .b{height:16px;border-radius:4px;background:var(--tl)}
+.row .b.alt{background:var(--br)}
+.row .n{text-align:right;font-variant-numeric:tabular-nums}
+.alert{font-size:14px;border-left:3px solid var(--red);background:var(--reds);padding:10px 12px;border-radius:0 8px 8px 0}
+.alert.ok{border-color:var(--tl);background:var(--tls)}
+/* systems */
+.sys{display:grid;grid-template-columns:minmax(0,1fr) 120px minmax(0,1fr);gap:0;align-items:center}
+.col{display:grid;gap:10px}
+.node{border:1px solid var(--ln);background:var(--bg);border-radius:12px;padding:12px 14px;text-align:left;font:500 15px Inter;color:var(--ink);cursor:pointer;min-height:44px;display:grid;gap:2px}
+.node small{color:var(--mu);font-size:13px}
+.node[aria-pressed=true]{border-color:var(--br);box-shadow:0 0 0 2px var(--brs)}
+.hub{height:100%;display:grid;place-items:center;position:relative}
+.hub svg{position:absolute;inset:0;width:100%;height:100%}
+.hubc{position:relative;width:96px;height:96px;border-radius:50%;display:grid;place-items:center;text-align:center;font:600 13px "Space Grotesk";background:var(--br);color:#fff;padding:8px;transition:opacity .3s}
+.today .hubc{background:var(--sk);color:var(--mu);border:2px dashed var(--ln)}
+.today .flow{stroke:var(--red);stroke-dasharray:4 6;opacity:.6}
+.flow{stroke:var(--br);stroke-width:2;fill:none}
+.sysnote{margin-top:16px;min-height:5.5em}
+/* more + phases */
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px}
+.more .cost h3{font-size:17px}
+.phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:4px solid var(--br);margin-top:10px}
+.ph{padding:18px 18px 0 0;display:grid;gap:8px;align-content:start;position:relative}
+.ph::before{content:"";position:absolute;top:-12px;left:0;width:20px;height:20px;border-radius:50%;background:var(--br);border:4px solid var(--bg)}
+.ph .when{font:600 14px "Space Grotesk";color:var(--br)}
+.ph ul{margin:0;padding-left:18px;font-size:15px;display:grid;gap:4px}
+.close{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:start}
+.who{background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:20px;display:grid;gap:8px}
+footer{border-top:1px solid var(--ln);padding:20px 0 40px;font-size:13px;color:var(--mu)}
+@media(max-width:900px){.hero,.built,.pgrid,.close,.dgrid{grid-template-columns:minmax(0,1fr)}.links{display:none}}
+@media(max-width:700px){.sys{grid-template-columns:minmax(0,1fr)}.hub{height:110px}.phases{grid-template-columns:minmax(0,1fr);border-top:0;border-left:4px solid var(--br)}.ph{padding:0 0 20px 22px}.ph::before{top:2px;left:-12px}.stage{grid-template-columns:7.5em minmax(0,1fr) 4em}.drop{padding-left:0}.row{grid-template-columns:7em minmax(0,1fr) 3em}}
+@media(prefers-reduced-motion:reduce){.scan{animation:none}.bar{transition:none}}
+</style>
+</head>
+<body>
+<nav class="top"><div class="wrap">
+<a class="logo" href="#top" aria-label="Kitebaze"><svg viewBox="0 0 26 22" aria-hidden="true"><path d="M2 20 L10 3 L24 7 Z" fill="#9F6B4E"/><path d="M2 20 L24 7 L13 13 Z" fill="#17191F" opacity=".85"/></svg>Kitebaze</a>
+<div class="links"><a href="#cost">What it's costing</a><a href="#built">Website</a><a href="#automate">Automation</a><a href="#plan">Plan</a></div>
+<a class="btn" href="Wosler-Website-Audit.pdf" target="_blank" rel="noopener">Full audit (PDF)</a>
+</div></nav>
+
+<main id="top">
+<section class="band"><div class="wrap hero">
+<div>
+<p class="prep">Prepared for <b>Henry Madubuobi</b>, Wosler Diagnostics · November 30, 2026</p>
+<h1>Patients are choosing Wosler, then losing their way before they book.</h1>
+<p class="lead" style="margin-top:16px">We tested wosler.ca page by page, on a laptop and a phone. Your clinics, your 24/7 line and your reach into rural communities are real strengths. The website is where some of that demand leaks out. Here is what it's likely costing, what we've already rebuilt, and what we'd automate next.</p>
+<div class="impr"><b>One question for our call</b><span class="mu">How many booking requests start each month, and how many finish? Put your numbers in the calculator and you have the size of the leak in dollars.</span></div>
+<div class="actions"><a class="btn pri" href="#built">Watch the 4-minute demo</a><a class="btn" href="https://wosler-kitebaze.vercel.app/" target="_blank" rel="noopener">Open the rebuilt homepage</a></div>
+</div>
+<div class="leak" aria-label="Booking leak estimate">
+<div><p class="note">What one lost booking costs, at Alberta's published rate</p>
+<div class="res"><span class="big" id="rateV">$171.68</span><span class="mu" id="rateN">per complete abdominal ultrasound that never gets booked</span></div></div>
+<label for="ex" class="note" style="display:grid;gap:4px">Exam type<select id="ex" style="font:16px Inter;min-height:44px;padding:0 10px;border-radius:8px;border:1px solid var(--ln);background:var(--bg);color:var(--ink)"></select></label>
+<div class="formula" id="formula"></div>
+<div class="inputs">
+<label for="iv">Booking requests a month<input id="iv" type="number" min="0" step="10" placeholder="Your number"></label>
+<label for="id">% that never complete<input id="id" type="number" min="0" max="100" step="1" placeholder="Your number"></label>
+</div>
+<div id="yours" class="note" aria-live="polite"></div>
+<p class="note">Rates: Alberta Schedule of Medical Benefits via the <a href="https://apps.albertadoctors.org/fee-navigator/hsc/X310" target="_blank" rel="noopener">AMA Fee Navigator</a>, procedure list as of Nov 16, 2026. Base rate; children 12 and under are paid 30% more. Saskatchewan rates to confirm on our call.</p></div>
+</div></section>
+
+<section class="band" id="cost" style="padding-top:0"><div class="wrap">
+<div class="sechead"><h2>What it's costing you</h2><p class="lead">Five costs, each traced to something we found on the live site. The full evidence, with screenshots, is in the audit.</p></div>
+<div class="costs">
+<div class="cost"><h3>Bookings that start and never finish</h3><div class="fig">$171.68 per lost scan</div><p class="why">On a phone the booking form starts two screens down and won't submit without a PDF or photo upload. Three clinic pages lead nowhere, and "Test Clinic" sits in the live list.</p><p class="ev"><a href="Wosler-Website-Audit.pdf" target="_blank" rel="noopener">Audit: items 1, 2 and 5 · Alberta rate for an abdominal ultrasound (X310)</a></p></div>
+<div class="cost"><h3>Ad spend you can't see the return on</h3><div class="fig">0 conversions tracked</div><p class="why">A Google Ads tag runs on every page, but nothing records a booking or a call. You can't tell which ads bring patients and which just spend.</p><p class="ev"><a href="Wosler-Website-Audit.pdf" target="_blank" rel="noopener">Audit: item 4</a></p></div>
+<div class="cost"><h3>Front-desk time on questions the site should answer</h3><div class="fig">14 hrs / month per 10 calls a day</div><p class="why">Hours, prep and "which clinic is open" go to the phone because "Open Now" shows on every clinic, all the time. Every 10 information calls a day, at about 4 minutes each over 21 working days, is 14 hours of front-desk time a month. How many do you get?</p><p class="ev"><a href="Wosler-Website-Audit.pdf" target="_blank" rel="noopener">Audit: item 6</a></p></div>
+<div class="cost"><h3>Referrals that never arrive</h3><div class="fig">1 broken form</div><p class="why">Doctors refer to you through requisitions. The Calgary pain injection requisition returns "Page not found", and some forms sit in Google Drive.</p><p class="ev"><a href="Wosler-Website-Audit.pdf" target="_blank" rel="noopener">Audit: item 3</a></p></div>
+<div class="cost priv"><h3>Privacy exposure on health information</h3><div class="fig">3 provincial laws, 1 named</div><p class="why">The site collects health information through booking and requisition uploads. The privacy policy names only PIPEDA, not Alberta's HIA, Saskatchewan's HIPA or Nova Scotia's PHIA. It doesn't cover the forms or ad tracking, and the forms show no consent notice. If a patient or regulator asks, there's little to point to.</p><p class="ev"><a href="Wosler-Website-Audit.pdf" target="_blank" rel="noopener">Audit: item 9</a></p></div>
+</div>
+</div></section>
+
+<section class="band dark" id="built"><div class="wrap">
+<div class="sechead"><h2 style="color:#fff">The fix, already built</h2><p class="lead">We rebuilt your homepage on Wosler's own brand and booking stack, so you can judge the result rather than a promise. Twelve changes are marked on the page itself.</p></div>
+<div class="built">
+<div><div class="vid"><video controls preload="metadata" poster="img/poster.jpg" playsinline><source src="demo.mp4" type="video/mp4"></video></div>
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px"><a class="btn pri" href="https://wosler-kitebaze.vercel.app/" target="_blank" rel="noopener">Open the live homepage</a><a class="btn" href="https://wosler-kitebaze.vercel.app/explore-exams/" target="_blank" rel="noopener">Try Explore your exam</a></div></div>
+<div class="feats">
+<div class="feat"><img src="img/hero.jpg" alt="Rebuilt homepage hero with clinic footage"><div><b>A first screen that sells</b><span>Your clinic footage, 19 clinics, the 24/7 line and one Book button.</span></div></div>
+<div class="feat"><img src="img/finder.jpg" alt="Clinic finder showing the nearest clinic to Saskatoon"><div><b>Live clinic finder</b><span>Real open and closed status. Search any town and get the nearest clinic, never a dead end.</span></div></div>
+<div class="feat"><img src="img/ask.jpg" alt="Ask Wosler answering which clinics open Saturday"><div><b>Ask Wosler</b><span>Answers patient questions at any hour from your own site, with sources. Symptoms go to a doctor, not a guess.</span></div></div>
+<div class="feat"><img src="img/explore.jpg" alt="Explore your exam page with body map and prep steps"><div><b>Explore your exam</b><span>Tap the body, see the prep step by step, add reminders to a calendar.</span></div></div>
+<div class="feat"><img src="img/mobile.jpg" alt="Mobile view with Call, Ask and Book bar"><div><b>Built for phones</b><span>Call, Ask and Book stay one tap away on every screen.</span></div></div>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="automate"><div class="wrap">
+<div class="sechead"><h2>What we'd automate next</h2><p class="lead">The website is the front door. These are the systems behind it. Click through each one; they run on sample data, with no patient information.</p></div>
+<div class="tabs" role="tablist">
+<button class="tab" role="tab" aria-selected="true" aria-controls="p-snap" id="t-snap">Snap-to-book</button>
+<button class="tab" role="tab" aria-selected="false" aria-controls="p-dash" id="t-dash">Operations dashboard</button>
+<button class="tab" role="tab" aria-selected="false" aria-controls="p-sys" id="t-sys">Connected systems</button>
+</div>
+
+<div class="panel" id="p-snap" role="tabpanel" aria-labelledby="t-snap">
+<div class="pgrid">
+<div><h3>Patients snap their requisition. Your team just confirms.</h3>
+<p class="mu" style="margin-top:6px">Today a patient types their details and uploads a PDF. Here the phone does the typing.</p>
+<ol class="steps" id="steps"></ol>
+<div class="ctrl"><button class="btn" id="sb">Back</button><button class="btn pri" id="sn">Next step</button></div>
+<p class="note" style="margin-top:12px">Saves: re-keying for staff, drop-offs at the upload, calls asking "how do I prepare?"</p></div>
+<div class="phone" aria-live="polite"><div class="ph-top"><span>Wosler · Book</span><span id="pst">1/5</span></div><div class="ph-body" id="pbody"></div></div>
+</div></div>
+
+<div class="panel" id="p-dash" role="tabpanel" aria-labelledby="t-dash" hidden>
+<div class="dash">
+<div class="dbar"><div><h3>One view of bookings, calls, ads and no-shows</h3><p class="note">Sample data · last 30 days</p></div>
+<label for="dc" class="note">Clinic <select id="dc"></select></label></div>
+<div class="kpis" id="kpis"></div>
+<div class="dgrid">
+<div class="box"><b>Where bookings come from</b><div id="src"></div></div>
+<div class="box"><b>What needs attention</b><div id="alerts" style="display:grid;gap:8px"></div></div>
+</div>
+<div class="box"><b>Bookings by clinic</b><div id="byc" style="display:grid;gap:6px"></div></div>
+</div></div>
+
+<div class="panel" id="p-sys" role="tabpanel" aria-labelledby="t-sys" hidden>
+<div class="dbar" style="margin-bottom:16px"><div><h3>Your tools, joined up</h3><p class="note">Click any box to see what changes.</p></div>
+<div class="tabs" style="margin:0"><button class="tab" id="vt" aria-pressed="false">Today</button><button class="tab" id="vc" aria-pressed="true" aria-selected="true">Connected</button></div></div>
+<div class="sys" id="sys">
+<div class="col" id="ins"></div>
+<div class="hub"><svg id="wires" aria-hidden="true"></svg><div class="hubc" id="hubc">Kitebaze automation layer</div></div>
+<div class="col" id="outs"></div>
+</div>
+<div class="sysnote alert ok" id="sysnote"></div>
+</div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<div class="sechead"><h2>More that fits Wosler</h2><p class="lead">Smaller automations that pay back quickly at nineteen locations.</p></div>
+<div class="more">
+<div class="cost"><h3>Prep and reminder texts</h3><p class="why">The right prep for each exam sent the day before and an hour before. Fewer rescans and no-shows from a missed fast or a full bladder.</p></div>
+<div class="cost"><h3>Online referral for doctors</h3><p class="why">A two-minute referral form in place of fillable PDFs and fax. Wosler books the patient and the doctor gets a status update.</p></div>
+<div class="cost"><h3>Missed-call text-back</h3><p class="why">If a call drops or goes unanswered, the patient gets a text with a booking link within a minute.</p></div>
+<div class="cost"><h3>Google reviews after every visit</h3><p class="why">A short ask after each appointment, sent per clinic, to lift local search for all nineteen locations.</p></div>
+<div class="cost"><h3>Results-ready notice</h3><p class="why">Tell the patient their report has gone to their doctor, which cuts "are my results in?" calls.</p></div>
+<div class="cost priv"><h3>Privacy and consent layer</h3><p class="why">Consent notices on every form, a privacy notice that names HIA, HIPA and PHIA, consent for ad tracking, and Canadian data storage for uploads. Led by our privacy practice.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="plan" style="background:var(--sk)"><div class="wrap">
+<div class="sechead"><h2>How we'd roll it out</h2><p class="lead">Each phase stands on its own, so you see results before deciding on the next. Built on the systems you already have; nothing gets ripped out.</p></div>
+<div class="phases">
+<div class="ph"><span class="when">Phase 1 · 2 days</span><h3>Website and tracking</h3><ul><li>The rebuilt homepage, live</li><li>Fix dead pages, Test Clinic and the broken requisition</li><li>Booking and call tracking, Google Ads connected</li><li>Privacy notice and form consent</li></ul></div>
+<div class="ph"><span class="when">Phase 2 · 3 to 4 weeks</span><h3>Booking automation</h3><ul><li>Snap-to-book on phones</li><li>Prep and reminder texts</li><li>Online doctor referrals</li><li>Missed-call text-back</li></ul></div>
+<div class="ph"><span class="when">Phase 3 · 4 to 6 weeks</span><h3>Dashboard and connected systems</h3><ul><li>Phone line, booking and referrals in one flow</li><li>Operations dashboard by clinic</li><li>Reviews and results-ready notices</li></ul></div>
+</div>
+<p class="note" style="margin-top:20px">Timelines for phases 2 and 3 depend on access to your booking platform and phone assistant. We'll confirm them on our call.</p>
+</div></section>
+
+<section class="band"><div class="wrap close">
+<div><h2>Next step: a 20-minute call</h2><p class="lead" style="margin-top:12px">We'll walk you through the rebuilt homepage, agree what goes live first, and size the leak with your own booking numbers. Reply to this message or email us.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px"><a class="btn pri" href="mailto:tolu@kitebaze.com?subject=Wosler%20%C3%97%20Kitebaze">Email tolu@kitebaze.com</a><a class="btn" href="Wosler-Website-Audit.pdf" target="_blank" rel="noopener">Read the full audit (PDF, 10 pages)</a></div>
+<p class="note" style="margin-top:10px">tolu@kitebaze.com</p></div>
+<div class="who"><h3>Kitebaze</h3><p class="mu">An automation studio that helps clinics get a real return on AI. We connect the tools a practice already uses so less falls through the cracks.</p><p><b>Tolu Towoju</b>, founder · G20 Canadian delegate · background in information management, access and privacy.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap">Prepared by Kitebaze for Wosler Diagnostics. Dashboard and booking demos use sample data. Exam values are Alberta Schedule of Medical Benefits base rates; any loss total uses numbers you enter.</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const fmt=n=>'$'+Math.round(n).toLocaleString('en-CA');
+/* leak: confirmed rate first, owner's numbers second */
+const EX=[['X310','Complete abdominal ultrasound',171.68],['X311','Kidney, ureter and bladder ultrasound',138.72],['X312','Single-organ abdominal ultrasound',110.51],['X314','Female pelvic ultrasound with endovaginal scan',195.90],['X315','Female pelvic ultrasound (transvesical)',127.51],['X317','First-trimester obstetrical ultrasound',119.78],['X320','Second or third trimester obstetrical ultrasound',172.72],['X308','Breast ultrasound',126.74],['X301','Thyroid ultrasound',128.28]];
+const ex=$('#ex'),iv=$('#iv'),id=$('#id');
+ex.innerHTML=EX.map((e,i)=>`<option value="${i}">${e[1]} (${e[0]}) · $${e[2].toFixed(2)}</option>`).join('');
+const f2=n=>'$'+n.toLocaleString('en-CA',{minimumFractionDigits:2,maximumFractionDigits:2});
+function leak(){
+  const [code,name,r]=EX[+ex.value];
+  $('#rateV').textContent=f2(r);
+  $('#rateN').textContent=`per ${name.charAt(0).toLowerCase()+name.slice(1)} that never gets booked`;
+  $('#formula').innerHTML=[[10,''],[25,''],[50,'l']].map(([n,c])=>`<div class="fcell"><span>${n} lost a month</span><b class="${c}">${fmt(n*r*12)}<small style="font-size:.5em;font-weight:600"> /yr</small></b><span>${fmt(n*r)} a month</span></div>`).join('');
+  const v=+iv.value,d=+id.value;
+  if(iv.value!==''&&id.value!==''&&v>0&&d>0){const lost=v*Math.min(d,100)/100;$('#yours').innerHTML=`<b style="color:var(--red);font-size:16px">Your leak: ${fmt(lost*r*12)} a year (${Math.round(lost)} exams, ${fmt(lost*r)} a month)</b>`}
+  else $('#yours').textContent='Add your monthly requests and drop-off to see your own figure. If you don\'t know the drop-off, that is the first thing tracking will tell you.';
+}
+[ex,iv,id].forEach(e=>e.addEventListener('input',leak));leak();
+
+/* tabs */
+const tabs=[['t-snap','p-snap'],['t-dash','p-dash'],['t-sys','p-sys']];
+tabs.forEach(([t,p])=>$('#'+t).addEventListener('click',()=>{tabs.forEach(([t2,p2])=>{$('#'+t2).setAttribute('aria-selected',t2===t);$('#'+p2).hidden=t2!==t});if(t==='t-sys')wires();}));
+
+/* snap-to-book */
+const REQ=read=>`<div class="req${read?' read':''}"><span class="stamp">SAMPLE</span><div class="hd">Wosler General Imaging Requisition</div><div>Patient: <span class="hl">Jordan Sample</span> · DOB <span class="hl">1988-04-12</span></div><div>Exam: <span class="hl">☑ Abdominal ultrasound</span></div><div>History: <span class="hl">RUQ pain, query gallstones</span></div><div>Referring: <span class="hl">Dr. A. Example, Red Deer</span> · Fax 403-555-0142</div><div style="color:#888">Signature: ____________</div></div>`;
+const S=[
+ ['Snap','Point the camera at the requisition',`<p style="font-weight:600">Snap your requisition</p><div class="cam"><div class="scan"></div>${REQ(false)}</div><p style="color:#666">No scanner, no PDF. Any doctor's requisition works.</p>`],
+ ['Read','The form fills itself in',`<p style="font-weight:600">We read it for you</p>${REQ(true)}<div><div class="fld"><span>Exam</span><span>Abdominal ultrasound <span class="chip">Fasting</span></span></div><div class="fld"><span>Referred by</span><span>Dr. A. Example</span></div><div class="fld"><span>Patient</span><span>Jordan Sample</span></div></div><p style="color:#666">Patient checks the details and taps Continue.</p>`],
+ ['Match','Nearest open clinic suggested',`<p style="font-weight:600">Clinics near you</p><div class="card on"><b>Red Deer</b><span style="color:#1a7f37">● Open · until 4 PM · 12 km</span><span style="color:#666">Inside Summit Physio</span></div><div class="card"><b>Barrhead</b><span style="color:#666">Call for hours · 190 km</span></div><p style="font-weight:600">Earliest times</p><div style="display:flex;gap:6px;flex-wrap:wrap"><span class="card" style="padding:6px 10px">Thu 9:00</span><span class="card on" style="padding:6px 10px">Thu 10:30</span><span class="card" style="padding:6px 10px">Fri 1:15</span></div>`],
+ ['Prep','Exam-specific prep, sent automatically',`<p style="font-weight:600">How to get ready</p><div class="tl"><div><b>6–7 HRS BEFORE</b><span>No food or drink. Medication with water is fine.</span></div><div><b>THE DAY</b><span>No chewing gum before or during the exam.</span></div><div><b>LEAVE HOME</b><span>Requisition, health card, photo ID.</span></div></div><p style="color:#666">Sent by text the day before and the morning of. Prep from Wosler's own requisition.</p>`],
+ ['Confirm','Staff confirm from one board',`<div style="text-align:center;padding:8px;background:#e0f1ef;border-radius:10px"><b>Request received</b><br><span style="color:#444">Thu 10:30 · Wosler Red Deer</span></div><p style="font-weight:600">Staff board</p><div class="card"><b>Jordan Sample · Abdo US</b><span style="color:#666">Red Deer · Thu 10:30 · requisition read ✓</span><span class="pbtn" style="margin-top:4px">Confirm & text patient</span></div><div class="card"><b>2 more waiting</b><span style="color:#c0392b">1 missing signature · flagged</span></div>`]
+];
+let si=0;
+function snap(){
+  $('#steps').innerHTML=S.map((s,i)=>`<li><button data-i="${i}" ${i===si?'aria-current="step"':''}><span class="k">${i+1}</span><span>${s[0]}<small>${s[1]}</small></span></button></li>`).join('');
+  $('#pbody').innerHTML=S[si][2];$('#pst').textContent=(si+1)+'/5';
+  $('#sb').disabled=si===0;$('#sn').textContent=si===4?'Start again':'Next step';
+}
+$('#steps').addEventListener('click',e=>{const b=e.target.closest('button');if(b){si=+b.dataset.i;snap()}});
+$('#sn').addEventListener('click',()=>{si=si===4?0:si+1;snap()});
+$('#sb').addEventListener('click',()=>{if(si>0){si--;snap()}});
+snap();
+
+/* dashboard */
+const CL=['Airdrie','Barrhead','Brooks','Calgary Blackfoot','Calgary Saddlepeace','Cochrane','Fort McMurray','Red Deer','Vegreville','Wabasca','Whitecourt','Kamsack','Lloydminster','Meadow Lake','Melville','Onion Lake','Regina','Yorkton','Halifax'];
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const D=CL.map(c=>{const b=Math.round(40+rnd()*160);return{c,b,web:Math.round(b*(.25+rnd()*.2)),phone:Math.round(b*(.4+rnd()*.15)),ref:0,ns:+(3+rnd()*9).toFixed(1),calls:Math.round(b*(1.2+rnd()))}});
+D.forEach(d=>{d.ref=d.b-d.web-d.phone});
+$('#dc').innerHTML='<option value="all">All 19 clinics</option>'+CL.map((c,i)=>`<option value="${i}">${c}</option>`).join('');
+function dash(){
+  const k=$('#dc').value,set=k==='all'?D:[D[+k]];
+  const sum=f=>set.reduce((a,d)=>a+d[f],0);
+  const b=sum('b'),web=sum('web'),ph=sum('phone'),rf=sum('ref'),calls=sum('calls');
+  const ns=(set.reduce((a,d)=>a+d.ns*d.b,0)/b).toFixed(1);
+  const ads=Math.round(web*.38);
+  $('#kpis').innerHTML=[['Bookings',b.toLocaleString(),'+12% vs last month','up'],['Calls answered',calls.toLocaleString(),'24/7 assistant','up'],['No-show rate',ns+'%','-1.8 pts with reminders','up'],['Booked from ads',ads.toLocaleString(),'now measurable','up']].map(([l,v,c,cl])=>`<div class="kpi"><span class="note">${l}</span><span class="v">${v}</span><span class="c ${cl}">${c}</span></div>`).join('');
+  const src=[['Phone line',ph],['Website',web],['Doctor referral',rf]];
+  $('#src').innerHTML=src.map(([l,n],i)=>`<div class="row"><span>${l}</span><div class="b${i===1?' alt':''}" style="width:${n/b*100}%"></div><span class="n">${n}</span></div>`).join('');
+  const worst=[...set].sort((a,c)=>c.ns-a.ns)[0];
+  $('#alerts').innerHTML=`<div class="alert">${worst.c}: no-show rate ${worst.ns}%. Turn on the day-before reminder.</div><div class="alert">${Math.max(1,Math.round(b*.03))} requisitions missing a signature, flagged to staff.</div><div class="alert ok">Google Ads: ${ads} bookings this month, so cost per booking is now visible.</div>`;
+  const mx=Math.max(...set.map(d=>d.b));
+  $('#byc').innerHTML=[...set].sort((a,c)=>c.b-a.b).map(d=>`<div class="row"><span>${d.c}</span><div class="b" style="width:${d.b/mx*100}%"></div><span class="n">${d.b}</span></div>`).join('');
+}
+$('#dc').addEventListener('change',dash);dash();
+
+/* connected systems */
+const IN=[['web','Website & Ask Wosler','Bookings, questions'],['phone','24/7 phone assistant','Calls, call-backs'],['ref','Doctor referrals','Fax, email, online form'],['ads','Google Ads','Spend, clicks']];
+const OUT=[['book','Booking system (Hilum)','One queue for staff'],['msg','Patient texts & email','Prep, reminders, results-ready'],['dash','Operations dashboard','By clinic, by source'],['priv','Consent & audit log','HIA, HIPA, PHIA']];
+const NOTE={today:{web:'Website bookings arrive as uploads staff re-type. No record of who started and gave up.',phone:'Calls are answered 24/7, but booking details are re-entered by hand.',ref:'Referrals come by fax and email to separate inboxes. Some forms are broken links.',ads:'Ad spend has no link to bookings or calls.',book:'Staff work from several sources and copy details across.',msg:'Prep instructions are printed on the requisition; reminders depend on staff time.',dash:'No single view. Numbers come from separate tools, if at all.',priv:'Consent and access are not recorded at the point of collection.'},
+con:{web:'Snap-to-book reads the requisition and creates a ready-to-confirm request.',phone:'Call outcomes are logged, and missed calls get a text with a booking link.',ref:'Every referral, whatever the channel, lands as one request with the patient contacted automatically.',ads:'Each booking and call is traced back to the ad that brought it.',book:'One queue of complete requests. Staff confirm instead of re-typing.',msg:'Exam-specific prep and reminders go out automatically, per clinic.',dash:'Bookings, calls, no-shows and ad return in one view, by clinic.',priv:'Consent captured on every form, with a log you can show a regulator.'}};
+let mode='con',sel='web';
+const nd=([k,t,s])=>`<button class="node" data-k="${k}" aria-pressed="${k===sel}">${t}<small>${s}</small></button>`;
+$('#ins').innerHTML=IN.map(nd).join('');$('#outs').innerHTML=OUT.map(nd).join('');
+function sys(){
+  $('#sys').classList.toggle('today',mode==='today');
+  $('#hubc').textContent=mode==='today'?'Staff copy and paste':'Kitebaze automation layer';
+  $('#vt').setAttribute('aria-selected',mode==='today');$('#vc').setAttribute('aria-selected',mode==='con');
+  document.querySelectorAll('.node').forEach(n=>n.setAttribute('aria-pressed',n.dataset.k===sel));
+  const nm=[...IN,...OUT].find(x=>x[0]===sel)[1];
+  const n=$('#sysnote');n.className='sysnote alert'+(mode==='con'?' ok':'');
+  n.innerHTML=`<b>${nm}, ${mode==='today'?'today':'connected'}:</b> ${NOTE[mode][sel]}`;
+  wires();
+}
+function wires(){
+  const s=$('#wires'),W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+  if(window.innerWidth<=700){s.innerHTML=`<path class="flow" d="M${W/2} 0 V${H}"/>`;return}
+  const ys=n=>[...Array(n)].map((_,i)=>H*(i+.5)/n);
+  s.innerHTML=ys(4).map(y=>`<path class="flow" d="M0 ${y} C${W*.4} ${y},${W*.4} ${H/2},${W/2} ${H/2}"/><path class="flow" d="M${W/2} ${H/2} C${W*.6} ${H/2},${W*.6} ${y},${W} ${y}"/>`).join('');
+}
+document.querySelectorAll('.node').forEach(n=>n.addEventListener('click',()=>{sel=n.dataset.k;sys()}));
+$('#vt').addEventListener('click',()=>{mode='today';sys()});$('#vc').addEventListener('click',()=>{mode='con';sys()});
+const ro=new ResizeObserver(wires);ro.observe($('#sys'));
+sys();
+}
+</script>
+</body>
+</html>
