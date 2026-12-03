@@ -1,0 +1,168 @@
+category,focus_group,businesses,median_review_count,median_reviews_last_12mo,businesses_with_velocity_data,median_busy_score,pct_with_friction_signals(score>=3),median_friction_score
+Day care center,day homes / daycares,453,16,9.0,182,5.6,34.9,2.5
+Engineering consultant,geotech / materials testing / engineering,287,3,1,157,3.8,21.3,2.5
+Mortgage broker,,249,35,66.5,8,7.2,8.0,0
+Optometrist,,242,257.5,100.0,8,8.9,1.7,0.0
+Construction company,,230,6.0,5.5,8,4.6,20.4,2.5
+Electrician,,229,17,100.0,8,6.0,16.6,2.5
+Trucking company,,220,11.0,20.5,8,4.7,34.1,2.5
+Bookkeeping service,,207,12,90.5,8,5.4,18.4,2.5
+Physical therapist,,192,203.5,100.0,8,9.0,1.6,0.0
+Insurance agency,,190,13.0,100.0,8,4.7,23.2,2.5
+Concrete contractor,,179,10,32.5,8,4.9,19.6,1.5
+Tutoring service,,179,19,35.0,8,6.3,17.9,0.0
+Sign shop,signage & print shops,173,22,4,151,5.0,25.4,2.5
+General contractor,,169,20,58.0,8,6.1,8.3,2.5
+Landscaper,,162,22.5,60.0,8,6.15,15.4,1.0
+Print shop,signage & print shops,158,37.5,6.0,144,5.5,29.1,2.5
+Equipment rental agency,heavy equipment & tool rental,145,13,3.0,104,4.1,30.3,2.5
+Auto glass shop,,139,159,100.0,8,8.2,11.5,1.5
+Mover,,129,122,100.0,8,8.0,4.7,0
+Towing service,,124,28.5,90.5,8,6.5,12.1,0.0
+Janitorial service,,123,18,38.0,8,6.0,13.0,1.5
+Auto repair shop,,122,112.5,85.0,8,8.15,21.3,2.5
+Water damage restoration service,,121,27,41.0,8,6.2,6.6,0
+Painter,,118,33.0,66.0,8,7.1,24.6,0.5
+Home inspector,testing & inspection labs,117,47,15.0,92,6.6,22.2,0.0
+Tree service,,111,45,100.0,8,7.1,10.8,0
+Window cleaning service,,110,26.5,100.0,8,7.0,20.0,0.0
+Courier service,,109,24,56.0,8,5.3,24.8,1.5
+Environmental consultant,environmental consulting,107,1,0.0,36,2.8,9.3,2.5
+Machine shop,,100,3.5,6.0,8,3.95,33.0,2.5
+Dry wall contractor,,98,4.0,18.5,8,3.85,39.8,2.5
+Architect,,94,2.0,0.5,8,3.8,18.1,2.5
+Fire protection service,fire protection & inspection,90,6.5,2.0,64,3.3,31.1,2.5
+Pest control service,,88,71.0,95.0,8,7.4,8.0,1.0
+Fence contractor,,88,22.0,21.0,8,5.7,11.4,2.0
+Appliance repair service,appliance / small engine / equipment repair,83,100,18.0,76,7.0,28.9,1.5
+Welder,,78,5.0,6.5,8,4.6,46.2,2.5
+Waste management service,environmental consulting,78,17.5,5,61,4.4,26.9,1.5
+House cleaning service,,78,23.0,86.5,8,6.5,17.9,1.2
+Architecture firm,,78,2.0,3.0,8,3.8,6.4,2.5
+Land surveyor,concrete scanning / GPR / utility locating,77,5,2,49,3.4,31.2,2.5
+Moving and storage service,,72,44.5,87.0,8,6.85,12.5,0.0
+Security system supplier,,71,18,26.0,8,5.0,22.5,2.5
+Insurance broker,,71,56,100.0,8,7.0,14.1,2.5
+Paving contractor,,70,7.5,12.5,8,4.2,15.7,1.5
+Funeral home,,70,25.0,39.5,8,5.55,21.4,1.5
+Crane service,heavy equipment & tool rental,68,4.5,1,45,3.75,27.9,2.5
+Family day care service,day homes / daycares,67,5,7.5,2,5.0,67.2,4
+Contractor,,66,4.0,14.5,8,4.15,33.3,2.5
+Lawn care service,,66,36.5,100.0,8,6.8,13.6,1.5
+Physical therapy clinic,,65,213,100.0,8,8.9,1.5,0
+Home builder,,61,5,13.0,8,4.6,11.5,0
+Security guard service,,58,25.5,46.0,8,5.5,8.6,0.0
+Garage door supplier,,57,41,100.0,8,7.2,0.0,0
+Flooring contractor,,57,38,26.5,8,6.7,5.3,1.5
+Excavating contractor,,55,3,6.0,8,3.8,40.0,2.5
+Oil field equipment supplier,,54,4.0,1.5,8,3.8,16.7,2.5
+Painting,,54,26.0,30.5,8,6.8,9.3,1.5
+Locksmith,locksmith,48,52.5,14.5,40,6.75,22.9,1.5
+Transportation service,,48,19.0,6.5,8,4.7,20.8,1.2
+Child care agency,day homes / daycares,45,4,19,7,4.6,46.7,2.5
+Junk removal service,,45,54,100.0,8,7.9,17.8,0.0
+Accountant,,45,6,14.5,8,4.2,26.7,2.5
+Cleaners,,42,4.0,30.5,8,4.4,35.7,2.5
+Cleaning service,,41,2,2.5,8,4.2,17.1,1.5
+Laboratory,geotech / materials testing / engineering,40,8.5,1.5,30,3.8,32.5,2.5
+Snow removal service,,38,4.5,43.0,8,4.0,31.6,2.0
+Manufacturer,,37,5,13.5,8,4.2,27.0,2.5
+Oilfield,,36,1.0,,0,3.1,11.1,1.5
+Security system installation service,,36,8.0,6.0,8,4.6,8.3,2.5
+Septic system service,,34,12.5,17.5,8,5.25,11.8,1.5
+Preschool,day homes / daycares,34,6.0,8,3,5.0,23.5,2.5
+Metal fabricator,,33,9,6.0,8,4.9,15.2,2.5
+Truck repair shop,,32,30.0,16.0,8,6.35,25.0,2.5
+Consultant,,31,3,2.0,8,3.8,22.6,2.5
+Delivery service,,31,7,12.5,8,2.8,25.8,0
+Car detailing service,,30,45.0,14.5,8,6.8,13.3,1.5
+Landscape designer,,30,16.5,11.0,8,5.5,16.7,0.0
+Key duplication service,,29,4,1.5,8,3.8,3.4,0
+Elevator service,,29,9,8.0,8,3.5,6.9,2.5
+Scaffolding rental service,heavy equipment & tool rental,29,2,3.0,14,2.5,41.4,2.5
+Tool rental service,heavy equipment & tool rental,28,11.5,3.5,24,3.25,17.9,1.5
+Accounting firm,,28,13.0,17.0,8,5.85,21.4,2.5
+Construction equipment supplier,,27,17,19.0,8,4.9,0.0,2.5
+Flooring store,,27,79,63.0,8,7.4,3.7,1.5
+Lawn sprinkler system contractor,,26,18.0,67.5,8,5.9,19.2,2.5
+Car wash,,26,297.0,44.5,8,7.7,42.3,1.5
+Small engine repair service,appliance / small engine / equipment repair,25,49,14,21,6.2,52.0,3.0
+Corporate office,,24,2.5,,0,3.65,8.3,2.5
+Mechanic,,24,36.0,46.5,8,7.25,41.7,2.5
+,,23,1,,0,2.2,34.8,0
+Fire protection equipment supplier,fire protection & inspection,22,5.0,3,13,3.75,27.3,2.5
+Pressure washing service,,22,19.5,11.5,8,5.25,22.7,1.2
+Shipping and mailing service,,22,18.0,64.5,8,4.7,4.5,0.0
+Landscaping supply store,,22,149.0,100.0,8,7.45,13.6,2.5
+Asphalt contractor,,22,6.5,4.5,8,3.8,9.1,1.2
+Machining manufacturer,,21,4,1.5,8,3.8,19.0,2.5
+Carpet cleaning service,,21,83,59.5,8,7.7,14.3,1
+Welding supply store,,21,9,9.0,8,4.9,28.6,2.5
+Medical laboratory,testing & inspection labs,20,185.0,46.5,20,6.85,45.0,2.5
+Utility contractor,concrete scanning / GPR / utility locating,20,5.5,4,15,3.8,25.0,2.5
+Electrical installation service,,20,15.5,5.0,8,5.15,10.0,2.5
+Auto body shop,,20,223.0,58.0,8,8.6,10.0,2.5
+Tool store,,20,1241.5,100.0,8,8.5,5.0,0.0
+Party equipment rental service,heavy equipment & tool rental,20,54.0,12.5,18,6.8,30.0,1.5
+Engineer,geotech / materials testing / engineering,19,1,2,7,2.6,31.6,2.5
+Repair service,appliance / small engine / equipment repair,19,11,4,15,4.6,26.3,2.5
+Safety equipment supplier,,19,5,4.0,8,4.5,21.1,2.5
+Crane rental agency,heavy equipment & tool rental,18,3.5,0,9,2.65,38.9,2.5
+Mortgage lender,,18,32.0,,0,5.25,0.0,0.0
+Education center,,17,3,,0,4.6,58.8,3
+Architectural designer,,17,3,,0,4.6,5.9,2.5
+Surveyor,,17,1,,0,3.8,0.0,2.5
+Garbage collection service,,17,14,5.0,8,4.6,41.2,1.5
+Tax preparation service,,17,20,,0,6.3,29.4,2.5
+Association / Organization,,16,2.0,,0,3.3,6.2,2.5
+Self-storage facility,,16,168.5,83.0,8,8.35,0.0,0.0
+Massage therapist,,16,62.5,75.0,8,7.1,12.5,0.0
+Computer repair service,appliance / small engine / equipment repair,15,15,10,11,4.4,20.0,1.5
+Oil & natural gas company,,15,2,,0,3.8,20.0,2.5
+Property maintenance,,15,12,,0,4.6,0.0,1.5
+Security service,,15,30,,0,6.5,0.0,0
+Handyman/Handywoman/Handyperson,,15,10,,0,5.8,40.0,2.5
+Insurance company,,15,10,,0,3.8,6.7,2.5
+Geotechnical engineer,geotech / materials testing / engineering,14,3.0,1.0,8,2.85,7.1,2.5
+Environmental health service,environmental consulting,14,3.5,1.0,8,3.8,21.4,2.5
+Building inspector,testing & inspection labs,14,23.5,2,11,4.75,14.3,0.0
+Mobile phone repair shop,,14,270.5,,0,9.05,14.3,0.0
+Pharmacy,,14,194.0,,0,6.95,0.0,0.0
+Custom home builder,,14,9.5,,0,5.5,7.1,1.5
+Garden center,,14,110.5,,0,7.9,0.0,0.0
+Shipping service,,14,21.0,,0,5.15,35.7,2.0
+Financial consultant,,14,0.0,,0,0.0,0.0,0.0
+Financial institution,,14,3.5,,0,3.8,21.4,0.0
+Auto glass repair service,appliance / small engine / equipment repair,14,36.0,14.0,12,6.3,42.9,2.5
+Asbestos testing service,testing & inspection labs,13,18,2,11,4.5,30.8,2.5
+Industrial equipment supplier,,13,4,,0,4.2,15.4,2.5
+Interior designer,,13,5,,0,4.8,0.0,2.5
+Building restoration service,,12,65.5,,0,7.15,8.3,0.0
+Training center,,12,146.5,,0,8.3,0.0,2.5
+Department store,,12,1896.0,,0,7.6,0.0,0.0
+Auto parts store,,12,122.0,,0,7.55,33.3,2.0
+Building materials supplier,,12,24.5,,0,5.95,0.0,2.5
+Graphic designer,signage & print shops,12,10.5,3,7,4.05,8.3,2.5
+Swimming pool contractor,,12,7.5,,0,4.05,8.3,2.5
+Loan agency,,12,154.5,,0,8.0,0.0,0.0
+Structural engineer,geotech / materials testing / engineering,11,5,4.5,10,4.8,9.1,2.5
+City government office,,11,0,,0,0.0,54.5,3
+Recycling center,,11,44,,0,6.6,9.1,1.5
+Appliance store,appliance / small engine / equipment repair,11,290,71,11,8.8,36.4,1.5
+Hot tub store,,11,64,,0,7.1,9.1,1.5
+Warehouse,,11,3,,0,3.8,45.5,2.5
+Arborist service,,11,16,,0,6.4,27.3,2.5
+Deck builder,,11,47,,0,7.5,0.0,1
+Life insurance agency,,11,3,,0,4.6,18.2,2.5
+Equipment supplier,,10,13.5,,0,4.5,10.0,2.5
+Government office,,10,10.0,,0,3.2,10.0,2.5
+Car repair and maintenance service,,10,125.5,,0,7.75,10.0,2.0
+Gas station,,10,100.5,,0,5.95,10.0,0.0
+Fire protection consultant,fire protection & inspection,10,17.5,8,7,4.1,50.0,2.8
+Fire station,,10,3.5,,0,3.9,20.0,0.8
+Engine rebuilding service,,10,23.0,,0,6.15,20.0,2.5
+Post office,,10,48.0,,0,4.7,10.0,0.0
+Grocery store,,10,1015.0,,0,8.3,0.0,0.0
+Paint store,,10,38.0,,0,6.75,0.0,0.0
+Swimming pool,,10,983.0,,0,8.55,0.0,0.0
+Learning center,,10,7.0,,0,4.65,40.0,2.5
